@@ -145,3 +145,10 @@ Las rutas de estos recursos están declaradas en `pubspec.yaml`. Las imágenes y
 ## Licencia
 
 El proyecto no declara todavía una licencia de distribución.
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
